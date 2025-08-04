@@ -1,0 +1,8 @@
+This is line 1 of the sample text file.
+Here is the second line with some different content.
+The third line contains a mix of words and numbers: 123 456.
+Line number four has some punctuation marks: !@#$%^&*()
+This is the fifth line, making it exactly 5 lines so far.
+And here's a sixth line to exceed the 5-line requirement.
+The seventh line adds even more content to test with.
+Finally, this eighth line completes our test file.
